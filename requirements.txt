@@ -1,0 +1,6 @@
+dash
+cryptography
+Pillow
+qrcode
+pybase64
+dash_daq
